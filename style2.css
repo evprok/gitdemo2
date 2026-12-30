@@ -1,17 +1,8 @@
 body {
   background-color: #D3D3D3;
-  color: #A00000;
 }
 
 h1, h2 {
   color: #990F02;
-}
-
-a {
-  color: #B22222;
-}
-
-a:hover {
-  color: #DC143C;
 }
 
